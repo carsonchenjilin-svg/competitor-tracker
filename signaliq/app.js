@@ -13,6 +13,9 @@
     menu.setAttribute('aria-expanded', 'false');
     menu.setAttribute('aria-label', 'Open menu');
   }));
+  document.querySelectorAll('.app-icon-img').forEach(image => {
+    image.addEventListener('error', () => { image.hidden = true; });
+  });
   const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
   function selectTab(selected, focus = false) {
     tabs.forEach(tab => {

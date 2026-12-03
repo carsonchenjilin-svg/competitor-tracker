@@ -21,3 +21,17 @@ body{background:#060d15;color:#edf5ff}
 .how-section{background:#060d15}.how-intro,.step p{color:#a2b3c1}.text-link{color:#8acbfc}.step{border-color:#ffffff14}.step-icon{background:#153145;color:#9bd7ff}.pricing-section{background:#0a1520}.price-card{background:#0e1e2a;border-color:#b8ddff20}.price-card.featured{border-color:#5fa8df;box-shadow:0 15px 45px #16476b33}.price-eyebrow{color:#8ac8f5}.popular{background:#21435a;color:#b3deff}.price-description,.price span{color:#a3b4c2}.price-caption,.pricing-footnote,.include-label{color:#8b9eac}.price-button.primary{background:#a9d9fc;border-color:#a9d9fc;color:#102334}.price-button.primary:hover{background:#81c3f6}.price-button.secondary{border-color:#b8def938;color:#dceffa}.price-button.secondary:hover{background:#1a3547}.price-divider{background:#ffffff14}.price-card li{color:#c2d0db}.price-card li::before{color:#8bcdf9}
 .closing-section{background:#060d15}.closing-card{background:radial-gradient(ellipse at 100% 5%,#28577d 0,transparent 47%),linear-gradient(110deg,#0a121c,#0b1a29 80%);border:1px solid #b3dcfa20}.closing-card p:not(.eyebrow){color:#b6c9d8}.orbit{border-color:#b1ddff28}.center-logo{background:transparent;box-shadow:0 0 70px #88caff25}.center-logo img{width:100%;height:100%;object-fit:contain}.orbit-spark{color:#b7e2ff}.footer{background:#040a10}.footer-top p,.footer-bottom{color:#839bac}.footer-links{color:#b8cbd9}.footer-bottom{border-color:#ffffff16}
 @media(max-width:760px){.nav-links{background:#0a1823}}
+
+/* Fitness-app demo */
+.app-store-link{grid-template-columns:42px minmax(0,1fr) 92px auto;min-height:73px;transition:background .16s ease}
+.app-store-link:hover{background:#183246}
+.app-store-link .app-info{min-width:0}.app-store-link .app-info b,.app-store-link .app-info small{display:block}.app-store-link .app-info b{font-size:13px;color:#eff8ff}.app-store-link .app-info small{font-size:12px;color:#a8bfce}
+.app-mfp{background:#1e3d69;color:#dceeff}.app-strava{background:#57321f;color:#ffbc91}.app-nike{background:#26343d;color:#eef6fa}
+.store-cta{font-size:11px;font-weight:750;color:#a7d9fb;border:1px solid #7fbee742;border-radius:6px;padding:7px 9px;white-space:nowrap}
+.app-store-link:hover .store-cta{color:#e2f4ff;border-color:#9ed4f7}
+.creator-avatar{width:58px;height:58px;background-image:url('fitness-creators.png');background-size:200% 200%;background-repeat:no-repeat;border:1px solid #b3dcfa26;box-shadow:0 3px 12px #0004}
+.creator-avatar.avatar-one{background-position:left top}.creator-avatar.avatar-two{background-position:right top}.creator-avatar.avatar-three{background-position:left bottom}
+.creator-card small{color:#a5bece}.creator-card p{line-height:1.5}
+@media(max-width:760px){.panel-pill{white-space:normal;text-align:center;max-width:112px}}
+@media(max-width:420px){.app-store-link{grid-template-columns:34px minmax(0,1fr) auto;gap:8px;padding:10px 8px}.app-store-link .signal-type{display:none}.app-store-link .app-info small{font-size:11px}.store-cta{font-size:10px;padding:6px}.creator-avatar{width:44px;height:44px}.creator-card small{font-size:10px;overflow-wrap:anywhere}.creator-card span{font-size:8px}}
+.app-square{position:relative;overflow:hidden}.app-icon-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="arc" x1=".1" y1=".1" x2=".85" y2=".85"><stop stop-color="#f2faff"/><stop offset=".48" stop-color="#b9e0ff"/><stop offset="1" stop-color="#78b8f7"/></linearGradient>
+    <linearGradient id="bar" x1=".25" y1="0" x2=".75" y2="1"><stop stop-color="#effaff"/><stop offset=".42" stop-color="#bbdfff"/><stop offset="1" stop-color="#80bdf7"/></linearGradient>
+    <linearGradient id="dot" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#effcff"/><stop offset="1" stop-color="#80dafa"/></linearGradient>
+  </defs>
+  <path d="M9.5 53.5C10.9 27.8 32.8 7.7 58.6 8.5c4.2.1 8.1.8 11.7 1.8" fill="none" stroke="url(#arc)" stroke-width="9.7" stroke-linecap="round"/>
+  <path d="M91 34.6C97.1 54 89.5 72 75 83.3c-5.1 4-10.6 6.3-16.1 7.5" fill="none" stroke="url(#arc)" stroke-width="9.7" stroke-linecap="round"/>
+  <circle cx="81.7" cy="19" r="7.5" fill="url(#dot)"/>
+  <rect x="23" y="58.8" width="13.7" height="27.3" rx="6.85" fill="url(#bar)"/>
+  <rect x="42.2" y="46.2" width="13.7" height="39.5" rx="6.85" fill="url(#bar)"/>
+  <rect x="61.4" y="32.6" width="13.7" height="46.9" rx="6.85" fill="url(#bar)"/>
+</svg>
